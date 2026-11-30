@@ -10,8 +10,8 @@ Open `index.html` to view it. It has no build step and no dependencies.
 
 - **24 screens** from the app's web interface, from sign-up to the final project dashboard
 - **The input**: the business idea and the answers to ten discovery questions
-- **The output**: 65 requirements (31 functional, 14 non-functional, 9 business, 7 rules, 4 technical), searchable and filterable by type
-- **What was fixed** in this round of requirement-quality work, and the **known limitations** for the next iteration
+- **The output**: 65 requirements as generated (31 functional, 14 non-functional, 9 business, 7 rules, 4 technical), and 59 after review, searchable and filterable by type, with an "After review" / "As generated" switch
+- **What was fixed** in this round of requirement-quality work, and the **five issues found in this run's output** with how each was corrected in review
 - **Generated files** you can open or download
 
 > The run used the app's mock AI mode (no Anthropic API key), so the content was produced by the built-in heuristics, not a language model.
@@ -39,12 +39,16 @@ Keyboard: use ← and → to move between screens. Each screen has its own link 
 
 ## The app itself
 
-The application code lives in [`unmeshpawar7-cpu/ai-requirements-agent`](https://github.com/unmeshpawar7-cpu/ai-requirements-agent). The ReqMind AI version shown here is on the `feature/reqmind-ai-rebuild` branch.
+The application code lives in [`unmeshpawar7-cpu/ai-requirements-agent`](https://github.com/unmeshpawar7-cpu/ai-requirements-agent). The `main` branch has the requirements engine as a REST API with a Swagger UI:
 
 ```bash
-git clone -b feature/reqmind-ai-rebuild https://github.com/unmeshpawar7-cpu/ai-requirements-agent.git
+git clone https://github.com/unmeshpawar7-cpu/ai-requirements-agent.git
 cd ai-requirements-agent
-cp .env.example .env        # add ANTHROPIC_API_KEY to use Claude; without it the app runs in mock mode
-docker compose up --build
-# open http://localhost:3000
+cp .env.example .env
+docker compose up --build   # or without Docker: make install && make run
+# open http://localhost:8000/docs
 ```
+
+It runs offline by default. To use Claude, set `LLM_PROVIDER=anthropic` and `ANTHROPIC_API_KEY` in `.env` and start with `EXTRAS=anthropic docker compose up --build`.
+
+The web interface shown in the walkthrough is on the `feature/reqmind-ai-rebuild` branch and will be published to the same repository.
