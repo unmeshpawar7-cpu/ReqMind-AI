@@ -1,6 +1,6 @@
 # ReqMind AI – run walkthrough
 
-**Live page:** https://unmeshpawar7-cpu.github.io/ReqMind-AI/ · **Source code:** [`ai-requirements-agent` (branch `feature/reqmind-ai-rebuild`)](https://github.com/unmeshpawar7-cpu/ai-requirements-agent/tree/feature/reqmind-ai-rebuild)
+**Live page:** https://unmeshpawar7-cpu.github.io/ReqMind-AI/ · **Source code:** [`ai-requirements-agent`](https://github.com/unmeshpawar7-cpu/ai-requirements-agent)
 
 A screen-by-screen walkthrough of one complete ReqMind AI run: a single business idea (the FieldFlow field-service example) turned into requirements, architecture, user stories, tests, a traceability matrix, a change request and eight project documents.
 
@@ -39,7 +39,7 @@ Keyboard: use ← and → to move between screens. Each screen has its own link 
 
 ## The app itself
 
-The application code lives in [`unmeshpawar7-cpu/ai-requirements-agent`](https://github.com/unmeshpawar7-cpu/ai-requirements-agent). The ReqMind AI version shown here is on the [`feature/reqmind-ai-rebuild`](https://github.com/unmeshpawar7-cpu/ai-requirements-agent/tree/feature/reqmind-ai-rebuild) branch.
+The application code lives in [`unmeshpawar7-cpu/ai-requirements-agent`](https://github.com/unmeshpawar7-cpu/ai-requirements-agent). The ReqMind AI version shown here is on the `feature/reqmind-ai-rebuild` branch.
 
 ```bash
 git clone -b feature/reqmind-ai-rebuild https://github.com/unmeshpawar7-cpu/ai-requirements-agent.git
